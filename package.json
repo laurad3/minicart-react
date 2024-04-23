@@ -13,7 +13,7 @@
     "babelify": "^10.0.0",
     "breakpoint-sass": "^2.7.1",
     "browserify": "^16.5.0",
-    "gh-pages": "^2.2.0",
+    "gh-pages": "^5.0.0",
     "gulp": "^3.9.1",
     "gulp-autoprefixer": "^7.0.1",
     "gulp-sass": "^4.0.2",
