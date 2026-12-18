@@ -83,7 +83,9 @@
 
 			.btn--qty {
 				background-color: inherit;
-				padding: 2px 5px;
+				min-width: 24px;
+				min-height: 24px;
+				padding: 0 5px;
 			}
 
 			.qty {
@@ -93,20 +95,27 @@
 	}
 }
 
+.btn--trash {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	min-width: 24px;
+	min-height: 24px;
+	padding: 0;
+	background: none;
+
+	&:hover svg {
+		transform: rotate(15deg);
+	}
+}
+
 .trash-icon {
+	display: block;
 	width: 15px;
 
 	path,
 	line {
 		stroke-width: 12px;
-	}
-
-	&:hover {
-		cursor: pointer;
-
-		svg {
-			transform: rotate(15deg);
-		}
 	}
 }
 
@@ -127,9 +136,11 @@
 	.btn {
 		background: map-get($color-ui, 'wild-sand');
 		color: map-get($color-ui, 'black');
+		display: block;
 		width: 100%;
 		height: 60px;
 		line-height: 60px;
+		text-align: center;
 		font-size: map-get($font-size, 'default');
 		background: linear-gradient(to right, map-get($color-ui, 'black') 50%, map-get($color-ui, 'wild-sand') 50%);
 		background-size: 200% 100%;

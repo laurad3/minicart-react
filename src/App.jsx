@@ -64,11 +64,9 @@ const App = ({ items }) => {
     };
 
     return (
-        <div>
-            <div>
-                <Minicart items={minicartItems} handleTrash={handleTrash} handleIncrement={handleIncrement} handleDecrement={handleDecrement} />
-            </div>
-        </div>
+        <main>
+            <Minicart items={minicartItems} handleTrash={handleTrash} handleIncrement={handleIncrement} handleDecrement={handleDecrement} />
+        </main>
     );
 };
 

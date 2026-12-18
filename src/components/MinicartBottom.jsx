@@ -13,8 +13,8 @@ const getSum = (items) => {
 const MinicartActions = () => {
 	return (
 		<div className="minicart-actions">
-			<button className="btn"><span className="btn__text">View Basket</span></button>
-			<button className="btn"><span className="btn__text">Checkout</span></button>
+			<a href="#" className="btn"><span className="btn__text">View Basket</span></a>
+			<a href="#" className="btn"><span className="btn__text">Checkout</span></a>
 		</div>
 	);
 };
