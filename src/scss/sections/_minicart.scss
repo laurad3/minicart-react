@@ -1,3 +1,6 @@
+@use 'sass:map';
+@use 'includes/env' as *;
+
 .account {
 	position: relative;
 	display: flex;
@@ -8,7 +11,7 @@
 	// position: absolute;
 	// top: 50px;
 	// right: 20px;
-	border: 1px solid map-get($color-ui, 'wild-sand');
+	border: 1px solid map.get($color-ui, 'wild-sand');
 	max-width: 430px;
 	width: 100%;
 	margin-left: auto;
@@ -34,7 +37,7 @@
 			top: 0;
 			left: 0;
 			right: 0;
-			background-color: map-get($color-ui, 'white');
+			background-color: map.get($color-ui, 'white');
 			content: '';
 			height: 2px;
 		}
@@ -54,7 +57,7 @@
 		padding: 25px 20px;
 		display: flex;
     	align-items: center;
-    	background-color: map-get($color-ui, 'white');
+    	background-color: map.get($color-ui, 'white');
 	}
 
 	.item__image {
@@ -62,10 +65,10 @@
 	}
 
 	.item__content-wrapper {
-		background-color: map-get($color-ui, 'wild-sand');
+		background-color: map.get($color-ui, 'wild-sand');
 		flex: 1 0 auto;
 		padding: 20px;
-		font-size: map-get($font-size, 'default');
+		font-size: map.get($font-size, 'default');
 
 		.item__top-content,
 		.item__bottom-content {
@@ -123,9 +126,9 @@
 	display: flex;
 	justify-content: space-between;
 	padding: 20px;
-	font-weight: map-get($font-weight, 'bold');
-	border-top: 2px solid map-get($color-ui, 'wild-sand');
-	font-size: map-get($font-size, 'bigger');
+	font-weight: map.get($font-weight, 'bold');
+	border-top: 2px solid map.get($color-ui, 'wild-sand');
+	font-size: map.get($font-size, 'bigger');
 }
 
 .minicart-actions {
@@ -134,24 +137,24 @@
 	align-items: center;
 
 	.btn {
-		background: map-get($color-ui, 'wild-sand');
-		color: map-get($color-ui, 'black');
+		background: map.get($color-ui, 'wild-sand');
+		color: map.get($color-ui, 'black');
 		display: block;
 		width: 100%;
 		height: 60px;
 		line-height: 60px;
 		text-align: center;
-		font-size: map-get($font-size, 'default');
-		background: linear-gradient(to right, map-get($color-ui, 'black') 50%, map-get($color-ui, 'wild-sand') 50%);
+		font-size: map.get($font-size, 'default');
+		background: linear-gradient(to right, map.get($color-ui, 'black') 50%, map.get($color-ui, 'wild-sand') 50%);
 		background-size: 200% 100%;
 		background-position: right bottom;
 
 		&:first-of-type {
-			border-right: 1px solid map-get($color-ui, 'white');
+			border-right: 1px solid map.get($color-ui, 'white');
 		}
 
 		&:last-of-type {
-			border-left: 1px solid map-get($color-ui, 'white');	
+			border-left: 1px solid map.get($color-ui, 'white');	
 		}
 
 		&:hover {
@@ -159,7 +162,7 @@
 			transition: all .2s ease-out;
 
 			.btn__text {
-				color: map-get($color-ui, 'white');
+				color: map.get($color-ui, 'white');
 			}
 		}
 	}

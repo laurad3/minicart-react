@@ -2,12 +2,12 @@
 // # VARIABLES
 // -----------------------------------------------------------------------------
 
-@import 'vars/colors';
-@import 'vars/type';
-@import 'vars/z-index';
+@forward 'vars/colors';
+@forward 'vars/type';
+@forward 'vars/z-index';
 
 // -----------------------------------------------------------------------------
 // # MIXINS
 // -----------------------------------------------------------------------------
 
-@import 'mixins/size';
+@forward 'mixins/size';

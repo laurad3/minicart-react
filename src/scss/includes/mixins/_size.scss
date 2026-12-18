@@ -1,4 +1,5 @@
-@mixin size($width) {
+// Sets width and height; height defaults to width for squares.
+@mixin size($width, $height: $width) {
 	width: $width;
 	height: $height;
-};
+}
