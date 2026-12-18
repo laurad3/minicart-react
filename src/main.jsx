@@ -1,5 +1,4 @@
-import React from 'react';
-import ReactDOM from 'react-dom';
+import { createRoot } from 'react-dom/client';
 import './main.css';
 import App from './App';
 
@@ -30,6 +29,4 @@ const items = [
 	}
 ];
 
-ReactDOM.render(
-	<App items={items} />, document.getElementById('root')
-);
+createRoot(document.getElementById('root')).render(<App items={items} />);
