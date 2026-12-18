@@ -1,5 +1,5 @@
 import { createRoot } from 'react-dom/client';
-import './main.css';
+import './scss/main.scss';
 import App from './App';
 
 const items = [
